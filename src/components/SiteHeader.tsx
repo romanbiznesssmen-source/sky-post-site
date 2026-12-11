@@ -8,11 +8,13 @@ import { ArrowUpRight, List, X } from "@phosphor-icons/react";
 import { ua } from "@/content/ua";
 
 const links = [
-  { href: "#about", label: ua.nav.about },
-  { href: "#features", label: ua.nav.features },
-  { href: "#business", label: ua.nav.business },
-  { href: "#pricing", label: "Тарифи" },
-  { href: "#contacts", label: ua.nav.contacts },
+  { href: "/#about", label: ua.nav.about },
+  { href: "/#features", label: ua.nav.features },
+  { href: "/auto-channel", label: ua.nav.autoChannel },
+  { href: "/for-business", label: ua.nav.business },
+  { href: "/#pricing", label: ua.nav.pricing },
+  { href: "/instructions", label: ua.nav.instructions },
+  { href: "/#contacts", label: ua.nav.contacts },
 ];
 
 export function SiteHeader() {
@@ -46,11 +48,7 @@ export function SiteHeader() {
         aria-hidden={!open}
       >
         <div className="site-header__drawer-bar">
-          <Link
-            href="#hero"
-            className="nav__logo"
-            onClick={() => setOpen(false)}
-          >
+          <Link href="/" className="nav__logo" onClick={() => setOpen(false)}>
             <Image
               src={ua.brand.logo}
               alt={ua.brand.name}
@@ -103,10 +101,10 @@ export function SiteHeader() {
 
   return (
     <header
-      className={`site-header ${scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}
+      className={`site-header ${mounted && scrolled ? "is-scrolled" : ""} ${open ? "is-open" : ""}`}
     >
       <div className="container site-header__inner">
-        <Link href="#hero" className="nav__logo" onClick={() => setOpen(false)}>
+        <Link href="/" className="nav__logo" onClick={() => setOpen(false)}>
           <Image
             src={ua.brand.logo}
             alt={ua.brand.name}

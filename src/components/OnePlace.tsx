@@ -21,18 +21,15 @@ const iconMap = {
   tariff: CurrencyCircleDollar,
 } as const;
 
-const cardMeta: Record<
-  string,
-  { dark?: boolean; big?: boolean; chip: string }
-> = {
-  c1: { chip: "1 хв" },
-  c2: { dark: true, chip: "7 днів" },
-  c3: { chip: "A → B" },
-  c4: { dark: true, big: true, chip: "×N" },
-  c5: { chip: "фото · відео" },
-  c6: { dark: true, chip: "1 акаунт" },
-  c7: { big: true, chip: "18:30" },
-  c8: { dark: true, chip: "Start / Pro" },
+const cardMeta: Record<string, { dark?: boolean; big?: boolean }> = {
+  c1: {},
+  c2: { dark: true },
+  c3: {},
+  c4: { dark: true, big: true },
+  c5: {},
+  c6: { dark: true },
+  c7: { big: true },
+  c8: { dark: true },
 };
 
 function FeatureCard({
@@ -43,7 +40,7 @@ function FeatureCard({
   className?: string;
 }) {
   const Icon = iconMap[card.icon as keyof typeof iconMap];
-  const meta = cardMeta[card.id] ?? { chip: "" };
+  const meta = cardMeta[card.id] ?? {};
 
   return (
     <a
@@ -65,7 +62,7 @@ function FeatureCard({
           <span className="card__orb-shine" />
           <Icon size={40} weight="duotone" className="card__orb-icon" />
         </div>
-        <span className="card__chip">{meta.chip}</span>
+        <span className="card__chip">{card.chip}</span>
       </div>
       <h3 className="card__title">{card.title}</h3>
       <p className="card__count">{card.text}</p>

@@ -41,15 +41,16 @@ export function Connects() {
       <div className="container connects__inner">
         <div className="connects__left">
           <div className="connects__intro">
-            <span className="section-tag section-tag--dark">
-              {ua.connects.tag}
-            </span>
-
-            <h2 className="connects__title">
-              {ua.connects.titleLine1}
-              <br />
-              {ua.connects.titleLine2}
-            </h2>
+            <div className="heading-row">
+              <h2 className="connects__title">
+                {ua.connects.titleLine1}
+                <br />
+                {ua.connects.titleLine2}
+              </h2>
+              <span className="section-tag section-tag--dark">
+                {ua.connects.tag}
+              </span>
+            </div>
 
             <div className="connects__icons">
               <span>

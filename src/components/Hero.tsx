@@ -1,10 +1,10 @@
 import Image from "next/image";
-import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
 import { ua } from "@/content/ua";
 
 export function Hero() {
   return (
-    <section className="hero screen" id="hero">
+    <section className="hero hero--landing" id="hero">
       <div className="hero__atmosphere" aria-hidden>
         <div className="hero__mesh" />
         <div className="hero__glow" />
@@ -14,16 +14,20 @@ export function Hero() {
         <div className="hero__stars" />
       </div>
 
-      <div className="container hero__inner">
+      <div className="container hero__layout">
         <div className="hero__content">
           <div className="hero__heading">
             <div className="hero__title-wrap">
+              <p className="hero__brand-mark">{ua.hero.title}</p>
               <h1 className="hero__title">
                 <span className="hero__title-line">SKY</span>
-                <span className="hero__title-line hero__title-line--accent">POST</span>
+                <span className="hero__title-line hero__title-line--accent">
+                  POST
+                </span>
               </h1>
             </div>
           </div>
+          <p className="hero__headline">{ua.hero.headline}</p>
           <p className="hero__offer">{ua.hero.offer}</p>
           <div className="hero__actions">
             <a
@@ -37,42 +41,41 @@ export function Hero() {
                 <ArrowUpRight size={16} weight="bold" />
               </span>
             </a>
-            <a href="#features" className="hero__ghost">
-              Як це працює
+            <a href="#editorial" className="btn btn--ghost hero__ghost-btn">
+              {ua.hero.secondaryCta}
             </a>
           </div>
+          <ul className="hero__trust">
+            {ua.hero.trust.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
         </div>
 
-        <a href="#one-place" className="scroll-btn" aria-label="Прокрутити вниз">
-          <span className="scroll-btn__ring" />
+        <div className="hero__phone">
+          <div className="hero__orb" aria-hidden />
+          <div className="hero__ring" aria-hidden />
           <Image
-            src="/media/hero/button-scroll-white.svg"
+            src={ua.brand.logo}
             alt=""
-            width={62}
-            height={62}
+            width={280}
+            height={280}
+            className="hero__cloud"
           />
-        </a>
+          <Image
+            src="/media/hero/phone-skypost.png"
+            alt="SkyPost бот у Telegram"
+            width={1096}
+            height={1436}
+            className="hero__phone-img"
+            priority
+          />
+        </div>
       </div>
 
-      <div className="hero__phone">
-        <div className="hero__orb" aria-hidden />
-        <div className="hero__ring" aria-hidden />
-        <Image
-          src={ua.brand.logo}
-          alt=""
-          width={280}
-          height={280}
-          className="hero__cloud"
-        />
-        <Image
-          src="/media/hero/phone-skypost.png"
-          alt="SkyPost бот у Telegram"
-          width={1096}
-          height={1436}
-          className="hero__phone-img"
-          priority
-        />
-      </div>
+      <a href="#editorial" className="hero__scroll" aria-label="Прокрутити вниз">
+        <ArrowDown size={18} weight="bold" />
+      </a>
     </section>
   );
 }

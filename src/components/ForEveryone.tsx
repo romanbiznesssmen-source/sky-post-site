@@ -112,10 +112,8 @@ export function ForEveryone() {
             </div>
 
             <a
-              href={ua.brand.botUrl}
+              href={business.ctaHref}
               className="btn btn--accent everyone-card__btn"
-              target="_blank"
-              rel="noreferrer"
             >
               {business.cta}
               <span className="btn__icon btn__icon--dark">

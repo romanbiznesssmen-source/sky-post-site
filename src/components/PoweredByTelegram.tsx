@@ -26,11 +26,12 @@ export function PoweredByTelegram() {
 
         <div className="container telegram__inner">
           <div className="telegram__left">
-            <span className="section-tag section-tag--light">
-              {ua.telegram.tag}
-            </span>
-
-            <h2 className="telegram__title">{ua.telegram.title}</h2>
+            <div className="heading-row">
+              <h2 className="telegram__title">{ua.telegram.title}</h2>
+              <span className="section-tag section-tag--light">
+                {ua.telegram.tag}
+              </span>
+            </div>
             <p className="telegram__subtitle">{ua.telegram.subtitle}</p>
 
             <div className="telegram__features">

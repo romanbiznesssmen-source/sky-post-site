@@ -31,11 +31,16 @@ const planVisual = {
 
 export function Pricing() {
   return (
-    <section className="pricing screen" id="pricing">
+    <section className="pricing surface-light" id="pricing">
       <div className="container pricing__inner">
-        <span className="section-tag section-tag--dark">{ua.pricing.tag}</span>
-        <h2 className="pricing__title">{ua.pricing.title}</h2>
-        <p className="pricing__subtitle">{ua.pricing.subtitle}</p>
+        <header className="pricing__head">
+          <div className="heading-row">
+            <h2 className="pricing__title">{ua.pricing.title}</h2>
+            <span className="section-tag section-tag--dark">{ua.pricing.tag}</span>
+          </div>
+          <p className="pricing__subtitle">{ua.pricing.subtitle}</p>
+          <p className="pricing__note">{ua.pricing.note}</p>
+        </header>
 
         <div className="pricing__grid">
           {ua.pricing.plans.map((plan) => {
