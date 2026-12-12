@@ -83,7 +83,29 @@ export default function AutoChannelPage() {
             <p className="band__subtitle">{page.key}</p>
           </div>
 
-          <div className="band__grid band__grid--4">
+          <div className="editorial-sources editorial-sources--in-page">
+            <div className="editorial-sources__copy">
+              <p className="editorial-sources__eyebrow">
+                {ua.editorial.sources.eyebrow}
+              </p>
+              <h3 className="editorial-sources__title">
+                {ua.editorial.sources.title}
+              </h3>
+              <p className="editorial-sources__text">
+                {ua.editorial.sources.text}
+              </p>
+            </div>
+            <ul className="editorial-sources__list">
+              {ua.editorial.sources.items.map((item) => (
+                <li key={item.name}>
+                  <strong>{item.name}</strong>
+                  <span>{item.detail}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="band__grid band__grid--4 editorial-sources__follow">
             {ua.editorial.steps.map((step, i) => {
               const Icon = stepIcons[i] ?? PlugsConnected;
               return (

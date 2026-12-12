@@ -13,13 +13,15 @@ import { ua } from "@/content/ua";
 const stepIcons = [PlugsConnected, Eye, Broadcast, MagicWand];
 
 const pipeline = [
-  { label: "Джерела", meta: "3 канали", state: "live" },
+  { label: "Джерела", meta: "Threads + TG", state: "live" },
   { label: "Черга", meta: "12 постів", state: "wait" },
   { label: "Підтвердження", meta: "1 тап", state: "action" },
   { label: "Публікація", meta: "18:30", state: "done" },
 ];
 
 export function Editorial() {
+  const sources = ua.editorial.sources;
+
   return (
     <section className="band band--editorial editorial" id="editorial">
       <div className="band__glow" aria-hidden />
@@ -49,7 +51,7 @@ export function Editorial() {
               <span className="editorial-board__live" aria-hidden />
               <div>
                 <strong>Потік контенту</strong>
-                <p>Джерела → черга → тап → пост</p>
+                <p>Threads + Telegram → черга → тап → пост</p>
               </div>
               <span className="editorial-board__chip">онлайн</span>
             </div>
@@ -107,6 +109,22 @@ export function Editorial() {
               <strong>навіть офлайн</strong>
             </div>
           </aside>
+        </div>
+
+        <div className="editorial-sources">
+          <div className="editorial-sources__copy">
+            <p className="editorial-sources__eyebrow">{sources.eyebrow}</p>
+            <h3 className="editorial-sources__title">{sources.title}</h3>
+            <p className="editorial-sources__text">{sources.text}</p>
+          </div>
+          <ul className="editorial-sources__list">
+            {sources.items.map((item) => (
+              <li key={item.name}>
+                <strong>{item.name}</strong>
+                <span>{item.detail}</span>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="editorial-steps">
