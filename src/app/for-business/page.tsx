@@ -27,10 +27,7 @@ export default function ForBusinessPage() {
       <section className="subpage__hero subpage__hero--rich">
         <div className="container biz-hero-simple">
           <div className="biz-hero-simple__copy">
-            <div className="heading-row">
-              <h1>{page.title}</h1>
-              <span className="section-tag section-tag--light">БІЗНЕС</span>
-            </div>
+            <h1>{page.title}</h1>
             <p>{page.problem}</p>
             <p className="biz-hero-simple__lead">{page.lead}</p>
             <div className="subpage__hero-actions">
@@ -67,12 +64,9 @@ export default function ForBusinessPage() {
       <section className="band band--about">
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">
-                Один бот — багато каналів
-              </h2>
-              <span className="section-tag section-tag--dark">МОЖЛИВОСТІ</span>
-            </div>
+            <h2 className="band__title band__title--dark">
+              Один бот — багато каналів
+            </h2>
             <p className="band__subtitle band__subtitle--dark">
               {page.description}
             </p>
@@ -102,10 +96,7 @@ export default function ForBusinessPage() {
         <div className="band__glow band__glow--cyan" aria-hidden />
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title">Як це працює</h2>
-              <span className="section-tag section-tag--light">ПОТІК</span>
-            </div>
+            <h2 className="band__title">Як це працює</h2>
             <p className="band__subtitle">
               Від одного матеріалу до мережі каналів — без окремих таблиць.
             </p>
@@ -127,12 +118,9 @@ export default function ForBusinessPage() {
         <div className="container band__inner">
           <div className="biz-plan">
             <div className="biz-plan__copy">
-              <div className="heading-row">
-                <h2 className="band__title band__title--dark">
-                  {page.agency.title}
-                </h2>
-                <span className="section-tag section-tag--dark">AGENCY</span>
-              </div>
+              <h2 className="band__title band__title--dark">
+                {page.agency.title}
+              </h2>
               <p className="band__subtitle band__subtitle--dark">
                 {page.agency.text}
               </p>

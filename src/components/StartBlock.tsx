@@ -16,10 +16,7 @@ export function StartBlock() {
       <div className="band__glow band__glow--cyan" aria-hidden />
       <div className="container band__inner">
         <div className="band__copy band__copy--wide">
-          <div className="heading-row">
-            <h2 className="band__title band__title--wide">{ua.start.title}</h2>
-            <span className="section-tag section-tag--light">{ua.start.tag}</span>
-          </div>
+          <h2 className="band__title band__title--wide">{ua.start.title}</h2>
           <p className="band__subtitle band__subtitle--wide">
             Чотири кроки в боті — без окремих панелей і довгих налаштувань.
           </p>

@@ -83,10 +83,6 @@ export function OnePlace() {
       />
 
       <div className="one-place__stage">
-        <span className="section-tag section-tag--dark one-place__tag">
-          {ua.onePlace.tag}
-        </span>
-
         <div className="one-place__desktop">
           {ua.onePlace.cards.map((card) => (
             <FeatureCard key={card.id} card={card} />

@@ -39,10 +39,7 @@ export default function InstructionsPage() {
       <section className="subpage__hero subpage__hero--rich">
         <div className="container subpage__hero-grid">
           <div>
-            <div className="heading-row">
-              <h1>{page.title}</h1>
-              <span className="section-tag section-tag--light">ІНСТРУКЦІЯ</span>
-            </div>
+            <h1>{page.title}</h1>
             <p>{page.intro}</p>
             <div className="subpage__hero-actions">
               <a
@@ -78,10 +75,7 @@ export default function InstructionsPage() {
       <section className="band band--about" id="videos">
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">{page.videosTitle}</h2>
-              <span className="section-tag section-tag--dark">ВІДЕО</span>
-            </div>
+            <h2 className="band__title band__title--dark">{page.videosTitle}</h2>
             <p className="band__subtitle band__subtitle--dark">
               {page.videosLead}
             </p>
@@ -113,10 +107,7 @@ export default function InstructionsPage() {
         <div className="container band__inner">
           <header className="steps-guide__head">
             <div>
-              <div className="heading-row">
-                <h2 className="steps-guide__title">Від Start до першого поста</h2>
-                <span className="section-tag section-tag--light">КРОКИ</span>
-              </div>
+              <h2 className="steps-guide__title">Від Start до першого поста</h2>
               <p className="steps-guide__lead">
                 Сім кроків · близько п’яти хвилин · усе в Telegram.
               </p>
@@ -195,10 +186,7 @@ export default function InstructionsPage() {
       <section className="band band--faq">
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">{page.troublesTitle}</h2>
-              <span className="section-tag section-tag--dark">ДОПОМОГА</span>
-            </div>
+            <h2 className="band__title band__title--dark">{page.troublesTitle}</h2>
           </div>
 
           <div className="band__grid band__grid--3">

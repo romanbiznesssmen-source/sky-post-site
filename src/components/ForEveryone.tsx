@@ -15,9 +15,6 @@ export function ForEveryone() {
       <div className="container everyone__inner">
         <div className="everyone__header">
           <div>
-            <div className="everyone__labels">
-              <span className="is-active">{ua.everyone.tag}</span>
-            </div>
             <h2 className="everyone__title">
               {ua.everyone.title}
               <br />

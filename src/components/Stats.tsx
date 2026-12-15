@@ -13,10 +13,7 @@ export function Stats() {
     <section className="stats" id="stats">
       <div className="container stats__inner">
         <div className="stats__intro">
-          <div className="heading-row">
-            <h2 className="stats__title">{ua.stats.title}</h2>
-            <span className="section-tag section-tag--light">{ua.stats.tag}</span>
-          </div>
+          <h2 className="stats__title">{ua.stats.title}</h2>
           <p className="stats__subtitle">{ua.stats.subtitle}</p>
           <a
             href={ua.brand.botUrl}

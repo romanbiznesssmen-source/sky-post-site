@@ -31,12 +31,7 @@ export default function AlertsPage() {
       <section className="subpage__hero subpage__hero--rich">
         <div className="container subpage__hero-grid">
           <div>
-            <div className="heading-row">
-              <h1>{page.title}</h1>
-              <span className="section-tag section-tag--light">
-                {ua.alertsHome.tag}
-              </span>
-            </div>
+            <h1>{page.title}</h1>
             <p>{page.how}</p>
             <div className="subpage__hero-actions">
               <a
@@ -73,10 +68,7 @@ export default function AlertsPage() {
         <div className="band__glow" aria-hidden />
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title">Як виглядає в каналі</h2>
-              <span className="section-tag section-tag--light">ПРИКЛАДИ</span>
-            </div>
+            <h2 className="band__title">Як виглядає в каналі</h2>
             <p className="band__subtitle">
               Текст, емодзі й підпис — у вашому стилі. Бот лише публікує вчасно.
             </p>
@@ -96,14 +88,9 @@ export default function AlertsPage() {
       <section className="band band--about">
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">
-                Для місцевих каналів
-              </h2>
-              <span className="section-tag section-tag--dark">
-                {page.audienceTitle.toUpperCase()}
-              </span>
-            </div>
+            <h2 className="band__title band__title--dark">
+              Для місцевих каналів
+            </h2>
           </div>
 
           <div className="band__grid band__grid--4">
@@ -129,12 +116,7 @@ export default function AlertsPage() {
         <div className="band__glow band__glow--cyan" aria-hidden />
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title">Підключити за хвилину</h2>
-              <span className="section-tag section-tag--light">
-                {page.setupTitle.toUpperCase()}
-              </span>
-            </div>
+            <h2 className="band__title">Підключити за хвилину</h2>
           </div>
 
           <ol className="start-list">

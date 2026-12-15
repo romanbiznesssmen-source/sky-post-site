@@ -28,12 +28,7 @@ export function Editorial() {
       <div className="container band__inner">
         <div className="editorial__top">
           <div className="band__copy editorial__copy">
-            <div className="heading-row">
-              <h2 className="band__title">{ua.editorial.title}</h2>
-              <span className="section-tag section-tag--light">
-                {ua.editorial.tag}
-              </span>
-            </div>
+            <h2 className="band__title">{ua.editorial.title}</h2>
             <p className="band__subtitle">{ua.editorial.subtitle}</p>
             <Link
               href={ua.editorial.ctaHref}
@@ -113,7 +108,6 @@ export function Editorial() {
 
         <div className="editorial-sources">
           <div className="editorial-sources__copy">
-            <p className="editorial-sources__eyebrow">{sources.eyebrow}</p>
             <h3 className="editorial-sources__title">{sources.title}</h3>
             <p className="editorial-sources__text">{sources.text}</p>
           </div>

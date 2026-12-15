@@ -34,10 +34,7 @@ export function Pricing() {
     <section className="pricing surface-light" id="pricing">
       <div className="container pricing__inner">
         <header className="pricing__head">
-          <div className="heading-row">
-            <h2 className="pricing__title">{ua.pricing.title}</h2>
-            <span className="section-tag section-tag--dark">{ua.pricing.tag}</span>
-          </div>
+          <h2 className="pricing__title">{ua.pricing.title}</h2>
           <p className="pricing__subtitle">{ua.pricing.subtitle}</p>
           <p className="pricing__note">{ua.pricing.note}</p>
         </header>

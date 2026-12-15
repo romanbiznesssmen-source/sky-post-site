@@ -20,10 +20,7 @@ export function AiRewrite({
       <div className="container band__inner">
         <div className="ai-rewrite__layout">
           <div className="ai-rewrite__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">{ua.ai.title}</h2>
-              <span className="section-tag section-tag--dark">{ua.ai.tag}</span>
-            </div>
+            <h2 className="band__title band__title--dark">{ua.ai.title}</h2>
             <p className="band__subtitle band__subtitle--dark">{ua.ai.text}</p>
 
             <p className="ai-rewrite__note">

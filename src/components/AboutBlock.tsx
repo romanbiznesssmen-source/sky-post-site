@@ -14,10 +14,7 @@ export function AboutBlock() {
       <div className="container band__inner">
         <div className="band__header band__header--about">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title band__title--dark">{ua.about.title}</h2>
-              <span className="section-tag section-tag--dark">{ua.about.tag}</span>
-            </div>
+            <h2 className="band__title band__title--dark">{ua.about.title}</h2>
             <p className="band__subtitle band__subtitle--dark">{ua.about.text}</p>
           </div>
           <div className="band__collage" aria-hidden>

@@ -6,10 +6,7 @@ export function Faq() {
     <section className="band band--faq faq" id="faq">
       <div className="container faq__inner">
         <header className="faq__head">
-          <div className="heading-row">
-            <h2 className="faq__title">{ua.faq.title}</h2>
-            <span className="section-tag section-tag--dark">{ua.faq.tag}</span>
-          </div>
+          <h2 className="faq__title">{ua.faq.title}</h2>
           <p className="faq__lead">
             Короткі відповіді про публікації, джерела, права бота й підписку.
           </p>

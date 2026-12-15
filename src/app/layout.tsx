@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Montserrat } from "next/font/google";
+import { Manrope } from "next/font/google";
 import { ua } from "@/content/ua";
 import "./globals.css";
 
-const montserrat = Montserrat({
+const montserrat = Manrope({
   subsets: ["latin", "cyrillic"],
   variable: "--font-montserrat",
   display: "swap",

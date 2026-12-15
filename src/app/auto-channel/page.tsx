@@ -34,12 +34,7 @@ export default function AutoChannelPage() {
       <section className="subpage__hero subpage__hero--rich">
         <div className="container subpage__hero-grid">
           <div>
-            <div className="heading-row">
-              <h1>{page.title}</h1>
-              <span className="section-tag section-tag--light">
-                {ua.editorial.tag}
-              </span>
-            </div>
+            <h1>{page.title}</h1>
             <p>{page.problem}</p>
             <div className="subpage__hero-actions">
               <a
@@ -76,18 +71,12 @@ export default function AutoChannelPage() {
         <div className="band__glow" aria-hidden />
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title">Редакція в кишені</h2>
-              <span className="section-tag section-tag--light">ПОТІК</span>
-            </div>
+            <h2 className="band__title">Редакція в кишені</h2>
             <p className="band__subtitle">{page.key}</p>
           </div>
 
           <div className="editorial-sources editorial-sources--in-page">
             <div className="editorial-sources__copy">
-              <p className="editorial-sources__eyebrow">
-                {ua.editorial.sources.eyebrow}
-              </p>
               <h3 className="editorial-sources__title">
                 {ua.editorial.sources.title}
               </h3>
@@ -129,14 +118,9 @@ export default function AutoChannelPage() {
         <div className="container band__inner">
           <div className="band__header band__header--about">
             <div className="band__copy">
-              <div className="heading-row">
-                <h2 className="band__title band__title--dark">
-                  Контроль над потоком
-                </h2>
-                <span className="section-tag section-tag--dark">
-                  {page.filtersTitle.toUpperCase()}
-                </span>
-              </div>
+              <h2 className="band__title band__title--dark">
+                Контроль над потоком
+              </h2>
               <p className="band__subtitle band__subtitle--dark">
                 Відсікайте зайве ще до черги — лишайте лише те, що потрібно
                 каналу.
@@ -184,10 +168,7 @@ export default function AutoChannelPage() {
         <div className="band__glow band__glow--cyan" aria-hidden />
         <div className="container band__inner">
           <div className="band__copy">
-            <div className="heading-row">
-              <h2 className="band__title">{ua.modes.title}</h2>
-              <span className="section-tag section-tag--light">{ua.modes.tag}</span>
-            </div>
+            <h2 className="band__title">{ua.modes.title}</h2>
             <p className="band__subtitle">{ua.modes.note}</p>
           </div>
 
