@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope } from "next/font/google";
+import { Montserrat } from "next/font/google";
 import { ua } from "@/content/ua";
 import "./globals.css";
 
-const montserrat = Manrope({
+const montserrat = Montserrat({
   subsets: ["latin", "cyrillic"],
   variable: "--font-montserrat",
   display: "swap",
@@ -33,7 +33,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang={ua.meta.lang} className={montserrat.variable}>
+    <html
+      lang={ua.meta.lang}
+      className={montserrat.variable}
+    >
       <body>{children}</body>
     </html>
   );

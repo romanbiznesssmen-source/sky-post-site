@@ -1,21 +1,18 @@
 import {
   PencilSimple,
   CalendarBlank,
-  CopySimple,
   ArrowsLeftRight,
-  Image as ImageIcon,
   Broadcast,
   ClockCountdown,
   CurrencyCircleDollar,
 } from "@phosphor-icons/react/dist/ssr";
+import { OpenAIIcon, ThreadsIcon } from "@/components/BrandIcons";
 import { ua } from "@/content/ua";
 
 const iconMap = {
   pencil: PencilSimple,
   calendar: CalendarBlank,
-  copy: CopySimple,
   mirror: ArrowsLeftRight,
-  media: ImageIcon,
   channels: Broadcast,
   clock: ClockCountdown,
   tariff: CurrencyCircleDollar,
@@ -41,6 +38,8 @@ function FeatureCard({
 }) {
   const Icon = iconMap[card.icon as keyof typeof iconMap];
   const meta = cardMeta[card.id] ?? {};
+  const brand =
+    card.id === "c3" ? "threads" : card.id === "c5" ? "openai" : null;
 
   return (
     <a
@@ -60,7 +59,13 @@ function FeatureCard({
       <div className="card__visual" aria-hidden>
         <div className="card__orb">
           <span className="card__orb-shine" />
-          <Icon size={40} weight="duotone" className="card__orb-icon" />
+          {brand === "threads" ? (
+            <ThreadsIcon size={34} title="" className="card__orb-icon" />
+          ) : brand === "openai" ? (
+            <OpenAIIcon size={34} title="" className="card__orb-icon" />
+          ) : Icon ? (
+            <Icon size={40} weight="duotone" className="card__orb-icon" />
+          ) : null}
         </div>
         <span className="card__chip">{card.chip}</span>
       </div>

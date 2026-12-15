@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowDown, ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { OpenAIIcon, TelegramIcon, ThreadsIcon } from "@/components/BrandIcons";
 import { ua } from "@/content/ua";
 
 export function Hero() {
@@ -8,7 +9,7 @@ export function Hero() {
       <div className="hero__atmosphere" aria-hidden>
         <div className="hero__mesh" />
         <div className="hero__glow" />
-        <div className="hero__glow hero__glow--violet" />
+        <div className="hero__glow hero__glow--soft" />
         <div className="hero__glow hero__glow--cyan" />
         <div className="hero__grid" />
         <div className="hero__stars" />
@@ -29,6 +30,20 @@ export function Hero() {
           </div>
           <p className="hero__headline">{ua.hero.headline}</p>
           <p className="hero__offer">{ua.hero.offer}</p>
+          <div className="hero__brands" aria-label="Інтеграції">
+            <span className="glass-chip">
+              <ThreadsIcon size={14} title="" />
+              Threads
+            </span>
+            <span className="glass-chip">
+              <TelegramIcon size={14} title="" />
+              Telegram
+            </span>
+            <span className="glass-chip">
+              <OpenAIIcon size={14} title="" />
+              OpenAI
+            </span>
+          </div>
           <div className="hero__actions">
             <a
               href={ua.brand.botUrl}
@@ -47,7 +62,9 @@ export function Hero() {
           </div>
           <ul className="hero__trust">
             {ua.hero.trust.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item} className="glass-chip">
+                {item}
+              </li>
             ))}
           </ul>
         </div>

@@ -28,11 +28,11 @@ export function StartBlock() {
           </Link>
         </div>
 
-        <ol className="start-list start-list--full">
+        <ol className="start-list start-list--full v-rail">
           {ua.start.steps.map((step, i) => {
             const Icon = stepIcons[i] ?? ChatCircleDots;
             return (
-              <li key={step}>
+              <li key={step} className="glass-panel">
                 <span className="start-list__icon" aria-hidden>
                   <Icon size={22} weight="duotone" />
                 </span>

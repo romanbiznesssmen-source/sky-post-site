@@ -8,6 +8,7 @@ import {
   DeviceMobile,
   ChatsCircle,
 } from "@phosphor-icons/react";
+import { TelegramIcon } from "@/components/BrandIcons";
 import { ua } from "@/content/ua";
 
 const featureIcons = [CursorClick, DeviceMobile, ChatsCircle];
@@ -26,6 +27,12 @@ export function PoweredByTelegram() {
 
         <div className="container telegram__inner">
           <div className="telegram__left">
+            <div className="telegram__brand glass-chip">
+              <span className="brand-mark brand-mark--telegram" aria-hidden>
+                <TelegramIcon size={16} title="" />
+              </span>
+              <span>Telegram Bot API</span>
+            </div>
             <h2 className="telegram__title">{ua.telegram.title}</h2>
             <p className="telegram__subtitle">{ua.telegram.subtitle}</p>
 
@@ -33,9 +40,13 @@ export function PoweredByTelegram() {
               {ua.telegram.features.map((f, i) => {
                 const Icon = featureIcons[i] ?? CursorClick;
                 return (
-                  <article key={f.title} className="telegram-card">
+                  <article key={f.title} className="telegram-card glass-panel">
                     <div className="telegram-card__icon">
-                      <Icon size={28} weight="duotone" />
+                      {i === 0 ? (
+                        <TelegramIcon size={22} title="" />
+                      ) : (
+                        <Icon size={28} weight="duotone" />
+                      )}
                     </div>
                     <div className="telegram-card__body">
                       <h3 className="telegram-card__title">{f.title}</h3>

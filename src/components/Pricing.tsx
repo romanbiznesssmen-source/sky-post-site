@@ -31,7 +31,7 @@ const planVisual = {
 
 export function Pricing() {
   return (
-    <section className="pricing surface-light" id="pricing">
+    <section className="pricing" id="pricing">
       <div className="container pricing__inner">
         <header className="pricing__head">
           <h2 className="pricing__title">{ua.pricing.title}</h2>
